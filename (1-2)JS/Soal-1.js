@@ -18,7 +18,12 @@
  * PUT YOUR CODE BELOW HERE
 */
 
+const alas = 25;
+const tinggi = 25;
 
+const luasSegitiga = 0.5 * alas * tinggi;
+
+console.log(luasSegitiga);
 
 
 

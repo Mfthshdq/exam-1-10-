@@ -25,16 +25,16 @@
 
 //Tambahkan data kalian kedalam variable VALUE
 //Jangan ubah variable NAME
-const name = "";
-const age = "";
-const grade = "";
+const name = "Muhammad Miftahusshiddiq";
+const age = 17;
+const grade = "XI";
 
 
 //Fix this function
 function introduction(nama, umur, kelas) {
-    console.log("Hello nice to meet you, im ???, my age is ???, and right now im on ??? grade");
+    console.log(`Hello nice to meet you, im ${nama}, my age is ${umur}, and right now im on ${kelas} grade`);
 }
-
+console.log(introduction(name, age, grade));
 /**
  * -----------------------------------------------------------------------------------------------------------------------------------
  */
